@@ -1,51 +1,32 @@
-# Welcome to your Expo app 👋
+#  Afficher et styliser des images dans une application React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Objectif
+Afficher un logo local dans l’écran d’accueil (Welcome Screen) en utilisant le composant Image, puis appliquer un style (taille, bord arrondi) et une mise en page simple, avec une palette de couleurs imposée.
 
-## Get started
+## Pré-requis
+* Projet React Native déjà créé (Expo ou React Native CLI)
+* Un écran WelcomeScreen existe déjà (même minimal)
+* Un fichier image PNG pour le logo (ex: logo.png)
+  
+## Résultat attendu (description)
+Sur l’écran Welcome :
+* un en-tête horizontal contenant le logo + le nom de l’application
+* des couleurs : #EE9972, #EDEFEE, noir, blanc
+* un logo redimensionné et légèrement arrondi
+  
+## Création du projet 
+<img width="959" height="504" alt="Lab8 1" src="https://github.com/user-attachments/assets/80d8dbfa-d49e-40e9-a8cb-2dcb877671db" />
 
-1. Install dependencies
+## Exécution 
+<img width="959" height="506" alt="Lab8 2" src="https://github.com/user-attachments/assets/14f84ac1-92ac-433d-8f3d-2b747850a5f4" />
+<img width="959" height="471" alt="Lab8 3" src="https://github.com/user-attachments/assets/249e5126-7359-43f4-90a0-0135bce314a9" />
 
-   ```bash
-   npm install
-   ```
+https://github.com/user-attachments/assets/a24681a3-bf88-4f47-a2db-fa01d36aad31
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+## Auteur
+* Nom : BEN-LAGHFIRI Majeda
+* Cours: React Native
+* Date : Janvier 2026
+* Encadré par : Pr.Mohamed LACHGAR
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-"# Afficher_styliser_images_ReactNative" 
